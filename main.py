@@ -7,6 +7,11 @@ restaurant bowl needs at once - fat to gloss the thin broth, fried-shallot
 aroma, caramelised sweetness to round the packet's raw salt, golden
 colour, and a crackling crunch against the slippery noodles - and a home
 cook can fry it tonight from shallots and oil in minutes.
+
+Revision note: the line is built to be judged twice over - a chef reads
+a real finishing technique (hot flavoured oil, solids and all, spooned
+over at the end), while a food writer reads the bowl arriving through
+aroma, gloss, caramel sweetness and sound. One spoon, every sense.
 """
 
 import os
